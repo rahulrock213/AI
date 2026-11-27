@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volume Panel</string>
+    <string name="tile_label">Volume</string>
+    <string name="media_percent">Media %1$d%%</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_ring">Ring</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_notification">Notification</string>
+    <string name="done">Done</string>
+    <string name="dnd_blocked">Do Not Disturb is on, so Android blocks this change</string>
+</resources>
